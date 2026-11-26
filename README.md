@@ -12,6 +12,7 @@ Für die Live-Demo werden Java 27, Spring Boot 4.1 und Pact 4.7 verwendet.
 
 ## Vorträge & Folien
 
+- [JUG HH](https://www.meetup.com/de-de/jug-hamburg/events/317239033/), 26.11.2026 ([PDF](https://thomas-much.de/presentations/ApiTestsContractTests-JUGHH-2026.pdf))
 - [Java Forum Nord 2026](https://javaforumnord.de/2026/), 22.09.2026 ([PDF](https://thomas-much.de/presentations/ApiTestsContractTests-JFN-2026.pdf))
 - [DevLand 2026](https://www.devland.eu/de/), 13.03.2026 ([PDF](https://thomas-much.de/presentations/ApiTestsContractTests-DevLand-2026.pdf))
 - [JavaLand 2026](https://www.javaland.eu/de/home/), 10.03.2026 ([PDF](https://thomas-much.de/presentations/ApiTestsContractTests-JavaLand-2026.pdf))
